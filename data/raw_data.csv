@@ -1,0 +1,8 @@
+id,name,age,salary,department,join_date
+1,Employee_01,23,50000,IT,2020-01-01
+2,Employee_02,26,60000,HR,2019-01-01
+3,Employee_03,29,56500,IT,2018-01-01
+4,Employee_04,32,53700,Finance,2021-01-01
+5,Employee_05,35,72500,IT,2015-01-01
+6,Employee_06,38,45800,HR,2022-01-01
+7,Employee_07,41,48100,Finance,2020-01-01

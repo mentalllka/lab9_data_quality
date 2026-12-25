@@ -1,0 +1,14 @@
+
+{
+    "email": {
+        "enabled": false,
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "sender": "",
+        "password": "",
+        "recipient": ""
+    },
+    "slack": {
+        "enabled": false
+    }
+}
